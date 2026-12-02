@@ -1,20 +1,20 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-01T03:51:08.793Z",
+  "generatedAt": "2026-12-02T03:51:06.702Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
     "to": "2026-12-01"
   },
   "totals": {
-    "input": 115008927,
-    "output": 13807186,
-    "cacheRead": 1646297763,
-    "cacheWrite": 31664923,
+    "input": 115009327,
+    "output": 13935015,
+    "cacheRead": 1670004145,
+    "cacheWrite": 32897192,
     "reasoning": 457790,
-    "subagent": 114914667,
-    "total": 1806778799,
-    "sessions": 465,
+    "subagent": 115055887,
+    "total": 1831845679,
+    "sessions": 467,
     "activeDays": 40
   },
   "harnesses": [
@@ -22,16 +22,16 @@
       "id": "claude-code",
       "label": "Claude Code",
       "approximate": false,
-      "input": 106706164,
-      "output": 12755376,
-      "cacheRead": 1580366113,
-      "cacheWrite": 31664923,
+      "input": 106706564,
+      "output": 12883205,
+      "cacheRead": 1604072495,
+      "cacheWrite": 32897192,
       "reasoning": 0,
-      "subagent": 101415944,
-      "total": 1731492576,
+      "subagent": 101557164,
+      "total": 1756559456,
       "models": 6,
-      "sessions": 374,
-      "subagents": 165
+      "sessions": 376,
+      "subagents": 166
     },
     {
       "id": "opencode",
@@ -83,26 +83,26 @@
       "label": "Claude Opus 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 11560,
-      "output": 3188239,
-      "cacheRead": 658415547,
-      "cacheWrite": 21197686,
+      "input": 11954,
+      "output": 3315408,
+      "cacheRead": 682033325,
+      "cacheWrite": 22378005,
       "reasoning": 0,
       "subagent": 27858173,
-      "total": 682813032
+      "total": 707738692
     },
     {
       "id": "claude-haiku-5-5",
       "label": "Claude Haiku 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 2006,
-      "output": 1084330,
-      "cacheRead": 48057824,
-      "cacheWrite": 6467740,
+      "input": 2012,
+      "output": 1084990,
+      "cacheRead": 48146428,
+      "cacheWrite": 6519690,
       "reasoning": 0,
-      "subagent": 41108859,
-      "total": 55611900
+      "subagent": 41250079,
+      "total": 55753120
     },
     {
       "id": "claude-sonnet-5-5",
@@ -463,9 +463,9 @@
     },
     {
       "date": "2026-12-01",
-      "total": 4459429,
+      "total": 29526309,
       "byHarness": {
-        "claude-code": 4459429
+        "claude-code": 29526309
       }
     }
   ],
