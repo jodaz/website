@@ -1,36 +1,36 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-07T03:51:04.856Z",
+  "generatedAt": "2026-12-08T03:51:06.528Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
-    "to": "2026-12-06"
+    "to": "2026-12-08"
   },
   "totals": {
-    "input": 46919330,
-    "output": 7664052,
-    "cacheRead": 951399331,
-    "cacheWrite": 28283585,
+    "input": 46919318,
+    "output": 7669179,
+    "cacheRead": 946791391,
+    "cacheWrite": 28496027,
     "reasoning": 457790,
     "subagent": 97882914,
-    "total": 1034266298,
-    "sessions": 317,
-    "activeDays": 42
+    "total": 1029875915,
+    "sessions": 324,
+    "activeDays": 44
   },
   "harnesses": [
     {
       "id": "claude-code",
       "label": "Claude Code",
       "approximate": false,
-      "input": 38616567,
-      "output": 6612242,
-      "cacheRead": 885467681,
-      "cacheWrite": 28283585,
+      "input": 38616555,
+      "output": 6617369,
+      "cacheRead": 880859741,
+      "cacheWrite": 28496027,
       "reasoning": 0,
       "subagent": 84384191,
-      "total": 958980075,
+      "total": 954589692,
       "models": 6,
-      "sessions": 226,
+      "sessions": 233,
       "subagents": 121
     },
     {
@@ -70,13 +70,13 @@
       "label": "Claude Opus 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 10238,
-      "output": 2796023,
-      "cacheRead": 557626733,
-      "cacheWrite": 20017206,
+      "input": 10136,
+      "output": 2777002,
+      "cacheRead": 551136447,
+      "cacheWrite": 19793748,
       "reasoning": 0,
       "subagent": 21726205,
-      "total": 580450200
+      "total": 573717333
     },
     {
       "id": "deepseek-v4.1-flash",
@@ -96,26 +96,26 @@
       "label": "Claude Haiku 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 1708,
-      "output": 802536,
-      "cacheRead": 44026145,
-      "cacheWrite": 5007336,
+      "input": 1718,
+      "output": 804009,
+      "cacheRead": 44249469,
+      "cacheWrite": 5065839,
       "reasoning": 0,
       "subagent": 35423301,
-      "total": 49837725
+      "total": 50121035
     },
     {
       "id": "claude-sonnet-5-5",
       "label": "Claude Sonnet 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 1144,
-      "output": 315380,
-      "cacheRead": 25442866,
-      "cacheWrite": 3030098,
+      "input": 1224,
+      "output": 338055,
+      "cacheRead": 27101888,
+      "cacheWrite": 3407495,
       "reasoning": 0,
       "subagent": 15269954,
-      "total": 28789488
+      "total": 30848662
     },
     {
       "id": "grok-4.7-build",
@@ -319,9 +319,9 @@
     },
     {
       "date": "2026-11-06",
-      "total": 20489999,
+      "total": 11960652,
       "byHarness": {
-        "claude-code": 20489999
+        "claude-code": 11960652
       }
     },
     {
@@ -479,6 +479,20 @@
       "total": 4057004,
       "byHarness": {
         "claude-code": 4057004
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "total": 3319522,
+      "byHarness": {
+        "claude-code": 3319522
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "total": 819442,
+      "byHarness": {
+        "claude-code": 819442
       }
     }
   ],
