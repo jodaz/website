@@ -1,67 +1,67 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-08T03:51:06.528Z",
+  "generatedAt": "2026-12-09T03:51:06.095Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
   },
   "totals": {
-    "input": 46919318,
-    "output": 7669179,
-    "cacheRead": 946791391,
-    "cacheWrite": 28496027,
-    "reasoning": 457790,
-    "subagent": 97882914,
-    "total": 1029875915,
-    "sessions": 324,
-    "activeDays": 44
+    "input": 48705019,
+    "output": 8688566,
+    "cacheRead": 1070348424,
+    "cacheWrite": 30835683,
+    "reasoning": 730882,
+    "subagent": 111524329,
+    "total": 1158577692,
+    "sessions": 337,
+    "activeDays": 45
   },
   "harnesses": [
     {
       "id": "claude-code",
       "label": "Claude Code",
       "approximate": false,
-      "input": 38616555,
-      "output": 6617369,
-      "cacheRead": 880859741,
-      "cacheWrite": 28496027,
+      "input": 38617873,
+      "output": 7201911,
+      "cacheRead": 956505496,
+      "cacheWrite": 30835683,
       "reasoning": 0,
-      "subagent": 84384191,
-      "total": 954589692,
+      "subagent": 98025606,
+      "total": 1033160963,
       "models": 6,
-      "sessions": 233,
-      "subagents": 121
-    },
-    {
-      "id": "opencode",
-      "label": "OpenCode",
-      "approximate": false,
-      "input": 4919605,
-      "output": 715145,
-      "cacheRead": 44361602,
-      "cacheWrite": 0,
-      "reasoning": 242427,
-      "subagent": 13498723,
-      "total": 49996352,
-      "models": 7,
-      "sessions": 62,
-      "subagents": 2
+      "sessions": 236,
+      "subagents": 143
     },
     {
       "id": "grok",
       "label": "Grok CLI",
       "approximate": false,
-      "input": 3383158,
-      "output": 336665,
-      "cacheRead": 21570048,
+      "input": 5102523,
+      "output": 767974,
+      "cacheRead": 69293696,
       "cacheWrite": 0,
-      "reasoning": 215363,
+      "reasoning": 486655,
       "subagent": 0,
-      "total": 25289871,
+      "total": 75164193,
       "models": 3,
-      "sessions": 29,
+      "sessions": 37,
       "subagents": 0
+    },
+    {
+      "id": "opencode",
+      "label": "OpenCode",
+      "approximate": false,
+      "input": 4984623,
+      "output": 718681,
+      "cacheRead": 44549232,
+      "cacheWrite": 0,
+      "reasoning": 244227,
+      "subagent": 13498723,
+      "total": 50252536,
+      "models": 9,
+      "sessions": 64,
+      "subagents": 2
     }
   ],
   "models": [
@@ -70,13 +70,13 @@
       "label": "Claude Opus 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 10136,
-      "output": 2777002,
-      "cacheRead": 551136447,
-      "cacheWrite": 19793748,
+      "input": 11030,
+      "output": 3052457,
+      "cacheRead": 614905243,
+      "cacheWrite": 20740420,
       "reasoning": 0,
-      "subagent": 21726205,
-      "total": 573717333
+      "subagent": 23418588,
+      "total": 638709150
     },
     {
       "id": "deepseek-v4.1-flash",
@@ -92,43 +92,43 @@
       "total": 294454419
     },
     {
+      "id": "grok-4.7-build",
+      "label": "Grok 4.7 Build",
+      "harness": "grok",
+      "vendor": "xAI",
+      "input": 4617722,
+      "output": 744506,
+      "cacheRead": 68065152,
+      "cacheWrite": 0,
+      "reasoning": 477050,
+      "subagent": 0,
+      "total": 73427380
+    },
+    {
       "id": "claude-haiku-5-5",
       "label": "Claude Haiku 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 1718,
-      "output": 804009,
-      "cacheRead": 44249469,
-      "cacheWrite": 5065839,
+      "input": 2058,
+      "output": 1075520,
+      "cacheRead": 53467951,
+      "cacheWrite": 6173702,
       "reasoning": 0,
-      "subagent": 35423301,
-      "total": 50121035
+      "subagent": 46021497,
+      "total": 60719231
     },
     {
       "id": "claude-sonnet-5-5",
       "label": "Claude Sonnet 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 1224,
-      "output": 338055,
-      "cacheRead": 27101888,
-      "cacheWrite": 3407495,
+      "input": 1308,
+      "output": 375631,
+      "cacheRead": 29760365,
+      "cacheWrite": 3692616,
       "reasoning": 0,
-      "subagent": 15269954,
-      "total": 30848662
-    },
-    {
-      "id": "grok-4.7-build",
-      "label": "Grok 4.7 Build",
-      "harness": "grok",
-      "vendor": "xAI",
-      "input": 2898357,
-      "output": 313197,
-      "cacheRead": 20341504,
-      "cacheWrite": 0,
-      "reasoning": 205758,
-      "subagent": 0,
-      "total": 23553058
+      "subagent": 16620790,
+      "total": 33829920
     },
     {
       "id": "muse-spark-1.3-contributor-free",
@@ -171,16 +171,16 @@
     },
     {
       "id": "other",
-      "label": "Other (8)",
+      "label": "Other (10)",
       "harness": "other",
       "vendor": "Other",
-      "input": 976861,
-      "output": 177085,
-      "cacheRead": 10288107,
+      "input": 1041879,
+      "output": 180621,
+      "cacheRead": 10475737,
       "cacheWrite": 228945,
-      "reasoning": 69071,
+      "reasoning": 70871,
       "subagent": 3018953,
-      "total": 11670998
+      "total": 11927182
     }
   ],
   "daily": [
@@ -490,9 +490,17 @@
     },
     {
       "date": "2026-12-08",
-      "total": 819442,
+      "total": 129265035,
       "byHarness": {
-        "claude-code": 819442
+        "claude-code": 79390713,
+        "grok": 49874322
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "total": 256184,
+      "byHarness": {
+        "opencode": 256184
       }
     }
   ],
