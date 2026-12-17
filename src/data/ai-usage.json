@@ -1,37 +1,37 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-16T03:51:06.679Z",
+  "generatedAt": "2026-12-17T03:51:06.366Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
     "to": "2026-12-11"
   },
   "totals": {
-    "input": 15512004,
-    "output": 6411619,
-    "cacheRead": 812807447,
-    "cacheWrite": 27653803,
+    "input": 11849441,
+    "output": 5846015,
+    "cacheRead": 754610497,
+    "cacheWrite": 26637504,
     "reasoning": 968801,
-    "subagent": 94481969,
-    "total": 862384873,
-    "sessions": 269,
-    "activeDays": 41
+    "subagent": 93947451,
+    "total": 798943457,
+    "sessions": 256,
+    "activeDays": 40
   },
   "harnesses": [
     {
       "id": "claude-code",
       "label": "Claude Code",
       "approximate": false,
-      "input": 3674743,
-      "output": 4492460,
-      "cacheRead": 642236061,
-      "cacheWrite": 27645643,
+      "input": 12180,
+      "output": 3926856,
+      "cacheRead": 584039111,
+      "cacheWrite": 26629344,
       "reasoning": 0,
-      "subagent": 80983246,
-      "total": 678048907,
-      "models": 4,
-      "sessions": 158,
-      "subagents": 135
+      "subagent": 80448728,
+      "total": 614607491,
+      "models": 3,
+      "sessions": 145,
+      "subagents": 132
     },
     {
       "id": "opencode",
@@ -70,13 +70,13 @@
       "label": "Claude Opus 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 9674,
-      "output": 2703189,
-      "cacheRead": 539467297,
-      "cacheWrite": 18587191,
+      "input": 9170,
+      "output": 2557058,
+      "cacheRead": 508542959,
+      "cacheWrite": 17781362,
       "reasoning": 0,
       "subagent": 19683347,
-      "total": 560767351
+      "total": 528890549
     },
     {
       "id": "grok-4.7-build",
@@ -96,13 +96,13 @@
       "label": "Claude Haiku 5.5",
       "harness": "claude-code",
       "vendor": "Anthropic",
-      "input": 1968,
-      "output": 1047159,
-      "cacheRead": 51903645,
-      "cacheWrite": 5913892,
+      "input": 1942,
+      "output": 1044248,
+      "cacheRead": 51517279,
+      "cacheWrite": 5703422,
       "reasoning": 0,
-      "subagent": 44906304,
-      "total": 58866664
+      "subagent": 44371786,
+      "total": 58266891
     },
     {
       "id": "deepseek/deepseek-v4.1-flash",
@@ -116,19 +116,6 @@
       "reasoning": 143301,
       "subagent": 0,
       "total": 37251097
-    },
-    {
-      "id": "deepseek-v4.1-flash",
-      "label": "Deepseek V4.1 Flash",
-      "harness": "claude-code",
-      "vendor": "DeepSeek",
-      "input": 3662033,
-      "output": 416562,
-      "cacheRead": 26886246,
-      "cacheWrite": 0,
-      "reasoning": 0,
-      "subagent": 0,
-      "total": 30964841
     },
     {
       "id": "claude-sonnet-5-5",
@@ -170,17 +157,30 @@
       "total": 21668140
     },
     {
+      "id": "space-bunny-free",
+      "label": "Space Bunny Free",
+      "harness": "opencode",
+      "vendor": "Other",
+      "input": 880939,
+      "output": 136163,
+      "cacheRead": 14186582,
+      "cacheWrite": 0,
+      "reasoning": 49189,
+      "subagent": 838296,
+      "total": 15203684
+    },
+    {
       "id": "other",
-      "label": "Other (10)",
+      "label": "Other (9)",
       "harness": "other",
       "vendor": "Other",
-      "input": 2525569,
-      "output": 428929,
-      "cacheRead": 26846447,
+      "input": 1644630,
+      "output": 292766,
+      "cacheRead": 12659865,
       "cacheWrite": 0,
-      "reasoning": 120060,
-      "subagent": 3857249,
-      "total": 29800945
+      "reasoning": 70871,
+      "subagent": 3018953,
+      "total": 14597261
     }
   ],
   "daily": [
@@ -297,31 +297,24 @@
       }
     },
     {
-      "date": "2026-11-10",
-      "total": 20392402,
-      "byHarness": {
-        "claude-code": 20392402
-      }
-    },
-    {
       "date": "2026-11-11",
-      "total": 28754556,
+      "total": 28192263,
       "byHarness": {
-        "claude-code": 28754556
+        "claude-code": 28192263
       }
     },
     {
       "date": "2026-11-12",
-      "total": 7768257,
+      "total": 900593,
       "byHarness": {
-        "claude-code": 7768257
+        "claude-code": 900593
       }
     },
     {
       "date": "2026-11-13",
-      "total": 67437518,
+      "total": 31818461,
       "byHarness": {
-        "claude-code": 67437518
+        "claude-code": 31818461
       }
     },
     {
