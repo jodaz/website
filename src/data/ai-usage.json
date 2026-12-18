@@ -1,21 +1,21 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-17T03:51:06.366Z",
+  "generatedAt": "2026-12-18T03:51:06.556Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
-    "to": "2026-12-11"
+    "to": "2026-12-17"
   },
   "totals": {
-    "input": 11849441,
-    "output": 5846015,
+    "input": 11909349,
+    "output": 5846552,
     "cacheRead": 754610497,
     "cacheWrite": 26637504,
-    "reasoning": 968801,
+    "reasoning": 969186,
     "subagent": 93947451,
-    "total": 798943457,
-    "sessions": 256,
-    "activeDays": 40
+    "total": 799003902,
+    "sessions": 260,
+    "activeDays": 41
   },
   "harnesses": [
     {
@@ -37,15 +37,15 @@
       "id": "opencode",
       "label": "OpenCode",
       "approximate": false,
-      "input": 6734738,
-      "output": 1151185,
+      "input": 6794646,
+      "output": 1151722,
       "cacheRead": 101277690,
       "cacheWrite": 8160,
-      "reasoning": 482146,
+      "reasoning": 482531,
       "subagent": 13498723,
-      "total": 109171773,
-      "models": 11,
-      "sessions": 74,
+      "total": 109232218,
+      "models": 12,
+      "sessions": 78,
       "subagents": 2
     },
     {
@@ -171,16 +171,16 @@
     },
     {
       "id": "other",
-      "label": "Other (9)",
+      "label": "Other (10)",
       "harness": "other",
       "vendor": "Other",
-      "input": 1644630,
-      "output": 292766,
+      "input": 1704538,
+      "output": 293303,
       "cacheRead": 12659865,
       "cacheWrite": 0,
-      "reasoning": 70871,
+      "reasoning": 71256,
       "subagent": 3018953,
-      "total": 14597261
+      "total": 14657706
     }
   ],
   "daily": [
@@ -466,6 +466,13 @@
       "total": 24070887,
       "byHarness": {
         "opencode": 24070887
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "total": 60445,
+      "byHarness": {
+        "opencode": 60445
       }
     }
   ],
