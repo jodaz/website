@@ -1,21 +1,21 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-19T03:51:07.253Z",
+  "generatedAt": "2026-12-20T03:51:04.388Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
-    "to": "2026-12-18"
+    "to": "2026-12-19"
   },
   "totals": {
-    "input": 11971839,
-    "output": 5846981,
-    "cacheRead": 754612082,
-    "cacheWrite": 26637504,
-    "reasoning": 969409,
-    "subagent": 93947451,
-    "total": 799068406,
-    "sessions": 264,
-    "activeDays": 42
+    "input": 12595455,
+    "output": 5998704,
+    "cacheRead": 783366770,
+    "cacheWrite": 26639694,
+    "reasoning": 1082004,
+    "subagent": 104353610,
+    "total": 828600623,
+    "sessions": 268,
+    "activeDays": 43
   },
   "harnesses": [
     {
@@ -37,15 +37,15 @@
       "id": "opencode",
       "label": "OpenCode",
       "approximate": false,
-      "input": 6857136,
-      "output": 1152151,
-      "cacheRead": 101279275,
-      "cacheWrite": 8160,
-      "reasoning": 482754,
-      "subagent": 13498723,
-      "total": 109296722,
+      "input": 7480752,
+      "output": 1303874,
+      "cacheRead": 130033963,
+      "cacheWrite": 10350,
+      "reasoning": 595349,
+      "subagent": 23904882,
+      "total": 138828939,
       "models": 12,
-      "sessions": 82,
+      "sessions": 86,
       "subagents": 2
     },
     {
@@ -92,6 +92,19 @@
       "total": 73427380
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "label": "Deepseek/deepseek V4.1 Flash",
+      "harness": "opencode",
+      "vendor": "DeepSeek",
+      "input": 1720618,
+      "output": 373745,
+      "cacheRead": 64660270,
+      "cacheWrite": 7835,
+      "reasoning": 255862,
+      "subagent": 10406159,
+      "total": 66762468
+    },
+    {
       "id": "claude-haiku-5-5",
       "label": "Claude Haiku 5.5",
       "harness": "claude-code",
@@ -103,19 +116,6 @@
       "reasoning": 0,
       "subagent": 44371786,
       "total": 58266891
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "label": "Deepseek/deepseek V4.1 Flash",
-      "harness": "opencode",
-      "vendor": "DeepSeek",
-      "input": 1117749,
-      "output": 222121,
-      "cacheRead": 35905582,
-      "cacheWrite": 5645,
-      "reasoning": 143301,
-      "subagent": 0,
-      "total": 37251097
     },
     {
       "id": "claude-sonnet-5-5",
@@ -174,13 +174,13 @@
       "label": "Other (10)",
       "harness": "other",
       "vendor": "Other",
-      "input": 1767028,
-      "output": 293732,
+      "input": 1787775,
+      "output": 293831,
       "cacheRead": 12661450,
       "cacheWrite": 0,
-      "reasoning": 71479,
+      "reasoning": 71513,
       "subagent": 3018953,
-      "total": 14722210
+      "total": 14743056
     }
   ],
   "daily": [
@@ -480,6 +480,13 @@
       "total": 64504,
       "byHarness": {
         "opencode": 64504
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "total": 29532217,
+      "byHarness": {
+        "opencode": 29532217
       }
     }
   ],
