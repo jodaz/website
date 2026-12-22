@@ -1,21 +1,21 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-21T03:51:04.171Z",
+  "generatedAt": "2026-12-22T03:51:06.961Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
-    "to": "2026-12-19"
+    "to": "2026-12-21"
   },
   "totals": {
-    "input": 12595455,
-    "output": 5998704,
-    "cacheRead": 783366770,
-    "cacheWrite": 26639694,
-    "reasoning": 1082004,
+    "input": 12849911,
+    "output": 6054893,
+    "cacheRead": 791601864,
+    "cacheWrite": 26640951,
+    "reasoning": 1109547,
     "subagent": 104353610,
-    "total": 828600623,
-    "sessions": 268,
-    "activeDays": 43
+    "total": 837147619,
+    "sessions": 275,
+    "activeDays": 44
   },
   "harnesses": [
     {
@@ -37,15 +37,15 @@
       "id": "opencode",
       "label": "OpenCode",
       "approximate": false,
-      "input": 7480752,
-      "output": 1303874,
-      "cacheRead": 130033963,
-      "cacheWrite": 10350,
-      "reasoning": 595349,
+      "input": 7735208,
+      "output": 1360063,
+      "cacheRead": 138269057,
+      "cacheWrite": 11607,
+      "reasoning": 622892,
       "subagent": 23904882,
-      "total": 138828939,
+      "total": 147375935,
       "models": 12,
-      "sessions": 86,
+      "sessions": 93,
       "subagents": 2
     },
     {
@@ -79,6 +79,19 @@
       "total": 528890549
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "label": "Deepseek/deepseek V4.1 Flash",
+      "harness": "opencode",
+      "vendor": "DeepSeek",
+      "input": 1898050,
+      "output": 429397,
+      "cacheRead": 72891780,
+      "cacheWrite": 9092,
+      "reasoning": 283040,
+      "subagent": 10406159,
+      "total": 75228319
+    },
+    {
       "id": "grok-4.7-build",
       "label": "Grok 4.7 Build",
       "harness": "grok",
@@ -90,19 +103,6 @@
       "reasoning": 477050,
       "subagent": 0,
       "total": 73427380
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "label": "Deepseek/deepseek V4.1 Flash",
-      "harness": "opencode",
-      "vendor": "DeepSeek",
-      "input": 1720618,
-      "output": 373745,
-      "cacheRead": 64660270,
-      "cacheWrite": 7835,
-      "reasoning": 255862,
-      "subagent": 10406159,
-      "total": 66762468
     },
     {
       "id": "claude-haiku-5-5",
@@ -174,13 +174,13 @@
       "label": "Other (10)",
       "harness": "other",
       "vendor": "Other",
-      "input": 1787775,
-      "output": 293831,
-      "cacheRead": 12661450,
+      "input": 1864799,
+      "output": 294368,
+      "cacheRead": 12665034,
       "cacheWrite": 0,
-      "reasoning": 71513,
+      "reasoning": 71878,
       "subagent": 3018953,
-      "total": 14743056
+      "total": 14824201
     }
   ],
   "daily": [
@@ -487,6 +487,13 @@
       "total": 29532217,
       "byHarness": {
         "opencode": 29532217
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "total": 8546996,
+      "byHarness": {
+        "opencode": 8546996
       }
     }
   ],
