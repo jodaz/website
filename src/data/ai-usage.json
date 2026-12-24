@@ -1,21 +1,21 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-23T03:51:03.962Z",
+  "generatedAt": "2026-12-24T03:51:08.166Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
-    "to": "2026-12-22"
+    "to": "2026-12-23"
   },
   "totals": {
-    "input": 12979492,
-    "output": 6075233,
-    "cacheRead": 792592840,
+    "input": 13035044,
+    "output": 6076059,
+    "cacheRead": 792593992,
     "cacheWrite": 26644630,
-    "reasoning": 1127322,
+    "reasoning": 1127839,
     "subagent": 104353610,
-    "total": 838292195,
-    "sessions": 277,
-    "activeDays": 45
+    "total": 838349725,
+    "sessions": 280,
+    "activeDays": 46
   },
   "harnesses": [
     {
@@ -37,15 +37,15 @@
       "id": "opencode",
       "label": "OpenCode",
       "approximate": false,
-      "input": 7864789,
-      "output": 1380403,
-      "cacheRead": 139260033,
+      "input": 7920341,
+      "output": 1381229,
+      "cacheRead": 139261185,
       "cacheWrite": 15286,
-      "reasoning": 640667,
+      "reasoning": 641184,
       "subagent": 23904882,
-      "total": 148520511,
+      "total": 148578041,
       "models": 12,
-      "sessions": 95,
+      "sessions": 98,
       "subagents": 2
     },
     {
@@ -83,13 +83,13 @@
       "label": "Deepseek/deepseek V4.1 Flash",
       "harness": "opencode",
       "vendor": "DeepSeek",
-      "input": 2015405,
-      "output": 449626,
-      "cacheRead": 73882756,
+      "input": 2034757,
+      "output": 449986,
+      "cacheRead": 73883908,
       "cacheWrite": 10294,
-      "reasoning": 300753,
+      "reasoning": 300902,
       "subagent": 10406159,
-      "total": 76358081
+      "total": 76378945
     },
     {
       "id": "grok-4.7-build",
@@ -174,13 +174,13 @@
       "label": "Other (10)",
       "harness": "other",
       "vendor": "Other",
-      "input": 1877025,
-      "output": 294479,
+      "input": 1913225,
+      "output": 294945,
       "cacheRead": 12665034,
       "cacheWrite": 2477,
-      "reasoning": 71940,
+      "reasoning": 72308,
       "subagent": 3018953,
-      "total": 14839015
+      "total": 14875681
     }
   ],
   "daily": [
@@ -501,6 +501,13 @@
       "total": 1144576,
       "byHarness": {
         "opencode": 1144576
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "total": 57530,
+      "byHarness": {
+        "opencode": 57530
       }
     }
   ],
