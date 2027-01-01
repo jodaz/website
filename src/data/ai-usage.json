@@ -1,21 +1,21 @@
 {
   "$schema": "https://jodaz.vanguarddevs.com/schemas/ai-usage.json",
-  "generatedAt": "2026-12-31T03:51:05.037Z",
+  "generatedAt": "2027-01-01T03:51:05.746Z",
   "window": {
     "days": null,
     "from": "2026-09-04",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "totals": {
-    "input": 13895784,
-    "output": 3824173,
-    "cacheRead": 430746690,
-    "cacheWrite": 9897264,
-    "reasoning": 1128537,
+    "input": 13950799,
+    "output": 3828727,
+    "cacheRead": 430994218,
+    "cacheWrite": 9899416,
+    "reasoning": 1128736,
     "subagent": 56959112,
-    "total": 458363911,
-    "sessions": 198,
-    "activeDays": 40
+    "total": 458673160,
+    "sessions": 200,
+    "activeDays": 41
   },
   "harnesses": [
     {
@@ -37,15 +37,15 @@
       "id": "opencode",
       "label": "OpenCode",
       "approximate": false,
-      "input": 8788895,
-      "output": 1518025,
-      "cacheRead": 148193739,
-      "cacheWrite": 15286,
-      "reasoning": 641882,
+      "input": 8843910,
+      "output": 1522579,
+      "cacheRead": 148441267,
+      "cacheWrite": 17438,
+      "reasoning": 642081,
       "subagent": 23904882,
-      "total": 158515945,
+      "total": 158825194,
       "models": 13,
-      "sessions": 119,
+      "sessions": 121,
       "subagents": 2
     },
     {
@@ -174,13 +174,13 @@
       "label": "Other (11)",
       "harness": "other",
       "vendor": "Other",
-      "input": 2781779,
-      "output": 431741,
-      "cacheRead": 21597588,
-      "cacheWrite": 2477,
-      "reasoning": 73006,
+      "input": 2836794,
+      "output": 436295,
+      "cacheRead": 21845116,
+      "cacheWrite": 4629,
+      "reasoning": 73205,
       "subagent": 3018953,
-      "total": 24813585
+      "total": 25122834
     }
   ],
   "daily": [
@@ -463,6 +463,13 @@
       "total": 1336333,
       "byHarness": {
         "opencode": 1336333
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "total": 309249,
+      "byHarness": {
+        "opencode": 309249
       }
     }
   ],
